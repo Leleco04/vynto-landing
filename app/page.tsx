@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 const whatsappUrl = "https://wa.me/5543920001384";
@@ -129,7 +130,6 @@ function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
         <a href="#" className="flex items-center gap-2" aria-label="Vynto início">
           <LogoMark />
-          <span className="text-xl font-bold text-vynto-blue">Vynto</span>
         </a>
 
         <div className="hidden items-center gap-8 md:flex">
@@ -388,7 +388,6 @@ function Footer() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <a href="#" className="flex items-center gap-2">
             <LogoMark />
-            <span className="text-xl font-bold text-vynto-blue">Vynto</span>
           </a>
           <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-600">
             <a href="#funcionalidades" className="hover:text-vynto-blue">
@@ -564,26 +563,14 @@ type IconComponent = (props?: { className?: string }) => JSX.Element;
 
 function LogoMark() {
   return (
-    <svg
-      width="34"
-      height="34"
-      viewBox="0 0 34 34"
-      fill="none"
-      aria-hidden="true"
-      className="flex-none"
-    >
-      <rect width="34" height="34" rx="8" fill="#0F4C75" />
-      <path
-        d="M17 9.2v15.6M9.2 17h15.6"
-        stroke="white"
-        strokeWidth="3"
-        strokeLinecap="round"
-      />
-      <circle cx="10.6" cy="10.8" r="2.4" fill="#27AE60" />
-      <circle cx="23.4" cy="10.8" r="2.4" fill="#27AE60" />
-      <circle cx="11.3" cy="24" r="2" fill="#27AE60" />
-      <circle cx="22.7" cy="24" r="2" fill="#27AE60" />
-    </svg>
+    <Image
+      src="/images/logo.png"
+      alt=""
+      width={1693}
+      height={929}
+      priority
+      className="h-12 w-auto flex-none object-contain"
+    />
   );
 }
 
